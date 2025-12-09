@@ -1,0 +1,20 @@
+.products {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.products thead {
+    background-color: #34495e;
+    color: white;
+}
+
+.products th,
+.products td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ecf0f1;
+}
+
+.products tbody tr:nth-child(odd) {
+    background-color: #f8f9fa;
+}

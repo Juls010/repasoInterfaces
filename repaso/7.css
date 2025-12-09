@@ -1,0 +1,43 @@
+* {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.card {
+    border: 2px solid;
+    height: 400px;
+    width: 270px;
+}
+
+.imagen {
+    height: 180px;
+    background-color: rgb(231, 111, 111);
+}
+
+.info {
+    padding: 10px;
+}
+
+h4 {
+    text-align: center;
+    font-size: 18px;
+}
+
+p {
+    color: rgb(102, 98, 98);
+}
+
+.precio {
+    font-weight: bold;
+    color: rgb(73, 172, 73);
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+button {
+    width: 100%;
+    border: none;
+    height: 30px;
+    background-color: rgb(211, 89, 89);
+    color: white;
+    cursor: pointer;
+}

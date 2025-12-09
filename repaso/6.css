@@ -1,0 +1,33 @@
+* {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.table {
+    border: none;
+    width: 700px;
+    border-collapse: collapse;
+}
+
+.header {
+    background-color: rgb(30, 74, 104);
+    color: white;
+    padding: 10px;
+}
+
+.row1, .row3{
+    background-color: rgb(245, 245, 243);
+    padding: 10px;
+}
+
+th {
+    text-align: start;
+    padding: 10px;
+}
+
+tr {
+    padding: 10px;
+}
+
+td {
+    padding: 10px;
+}

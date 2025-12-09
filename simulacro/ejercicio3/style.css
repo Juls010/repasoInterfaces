@@ -1,0 +1,79 @@
+.countries--first {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    width: 390px;
+    border: 1px solid;
+    flex-direction: row-reverse;
+    margin: 0;
+    padding: 0;
+}
+
+.countries--first .country {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 15px;
+    flex-grow: 1;
+    padding: 10px;
+    border-radius: 2px;
+    border-right: 1px solid;
+}
+
+.countries--first .country:first-child {
+    border-right: none;
+}
+
+.countries--second {
+    display: flex;
+    list-style: none;
+    width: 200px;
+    border: 1px solid rgb(114, 111, 111);
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
+}
+
+.countries--second .country {
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    border-bottom: 1px solid;
+    text-align: start;
+    margin: 0;
+    flex-grow: 1;
+    font-size: 15px;
+    padding: 10px;
+}
+
+.countries--second .country:last-child {
+    border-bottom: none;
+}
+
+
+.countries--third {
+    display: flex;
+    list-style: none;
+    width: 200px;
+    border: 1px solid rgb(114, 111, 111);
+    flex-direction: column-reverse;
+    margin: 0;
+    padding: 0;
+}
+
+.countries--third .country {
+    text-align: start;
+    justify-content: start;
+    align-items: start;
+    text-align: start;
+    padding: 10px;
+    border-bottom: 1px solid;
+    flex-grow: 1;
+    margin: 1px;
+    font-size: 15px;
+}
+
+.countries--third .country:first-child {
+    border-bottom: none;
+}

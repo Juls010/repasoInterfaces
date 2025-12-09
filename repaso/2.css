@@ -1,0 +1,21 @@
+.container {
+    padding: 20px;
+    display: frex;
+}
+.container button {
+    border: none;
+    padding: 10px;
+    color: white;
+}
+
+.uno {
+    background-color: rgb(83, 165, 243);
+}
+
+.dos {
+    background-color: rgb(97, 190, 97);
+}
+
+.tres {
+    background-color: rgb(243, 172, 41);
+}
